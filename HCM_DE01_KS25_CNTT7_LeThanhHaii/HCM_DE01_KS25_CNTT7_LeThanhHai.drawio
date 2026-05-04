@@ -1,0 +1,181 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="LHs5f7zFFIY_4bJDkr2H">
+    <mxGraphModel dx="2589" dy="1942" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aa7LFn8uLDexDwdczdtd-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Medicine" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Đơn vị tính" vertex="1">
+          <mxGeometry height="60" width="80" x="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Tên thuốc" vertex="1">
+          <mxGeometry height="60" width="80" x="90" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Mã thuốc" vertex="1">
+          <mxGeometry height="60" width="80" x="290" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Chi tiết đơn thuốc" vertex="1">
+          <mxGeometry height="60" width="80" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Đơn giá" vertex="1">
+          <mxGeometry height="60" width="80" x="200" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-7" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-1" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="aa7LFn8uLDexDwdczdtd-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="360" as="sourcePoint" />
+            <mxPoint x="570" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-8" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-2" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="360" as="sourcePoint" />
+            <mxPoint x="570" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-9" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-6" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="410" as="sourcePoint" />
+            <mxPoint x="500" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-10" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-1" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="aa7LFn8uLDexDwdczdtd-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="360" as="sourcePoint" />
+            <mxPoint x="570" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-11" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-5" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="360" as="sourcePoint" />
+            <mxPoint x="570" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bệnh nhân( Patient )" vertex="1">
+          <mxGeometry height="60" width="120" x="630" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Số điện thoại" vertex="1">
+          <mxGeometry height="60" width="80" x="770" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Mã bệnh nhân" vertex="1">
+          <mxGeometry height="60" width="80" x="520" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Họ tên" vertex="1">
+          <mxGeometry height="60" width="80" x="590" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Ngày sinh" vertex="1">
+          <mxGeometry height="60" width="80" x="680" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Địa chỉ" vertex="1">
+          <mxGeometry height="60" width="80" x="800" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-18" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-12" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="aa7LFn8uLDexDwdczdtd-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="290" as="sourcePoint" />
+            <mxPoint x="450" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-19" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-12" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="aa7LFn8uLDexDwdczdtd-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="350" as="sourcePoint" />
+            <mxPoint x="590" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-20" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-12" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="aa7LFn8uLDexDwdczdtd-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="350" as="sourcePoint" />
+            <mxPoint x="590" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-21" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-12" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="aa7LFn8uLDexDwdczdtd-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="350" as="sourcePoint" />
+            <mxPoint x="590" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-22" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-12" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="aa7LFn8uLDexDwdczdtd-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="350" as="sourcePoint" />
+            <mxPoint x="590" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Phiếu khám" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-27" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Chẩn đoán bệnh" vertex="1">
+          <mxGeometry height="80" width="120" x="160" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Ngày khám" vertex="1">
+          <mxGeometry height="80" width="120" x="10" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Mã phiếu" vertex="1">
+          <mxGeometry height="80" width="120" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-31" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-27" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-32" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-28" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-33" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-29" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Chi tiết đơn thuốc" vertex="1">
+          <mxGeometry height="60" width="120" x="630" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-35" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Liều dùng" vertex="1">
+          <mxGeometry height="80" width="120" x="707" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-36" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Số lượng cấp" vertex="1">
+          <mxGeometry height="80" width="120" x="560" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-37" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-35" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-38" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-36" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-39" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-40" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-24" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-41" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-24" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aa7LFn8uLDexDwdczdtd-42" edge="1" parent="1" source="aa7LFn8uLDexDwdczdtd-12" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aa7LFn8uLDexDwdczdtd-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="330" as="sourcePoint" />
+            <mxPoint x="590" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
